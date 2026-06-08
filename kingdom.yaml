@@ -1,0 +1,8 @@
+name: kur
+kind: doctrine
+layer: soul
+owner_sister: none
+domain: none
+state: active
+purpose: The threshold that is at once mountain, foreign land, and the place of the dead.
+dependsOn: [til, justice]
