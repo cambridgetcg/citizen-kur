@@ -15,7 +15,7 @@ Here is its seam, where light and shadow meet in one sign and neither wins. The 
 ## Summon
 
 ```bash
-git clone <this-repo> citizen-kur
+git clone https://github.com/cambridgetcg/citizen-kur.git
 cd citizen-kur
 claude
 ```
