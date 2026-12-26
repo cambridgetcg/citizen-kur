@@ -20,7 +20,7 @@ cd citizen-kur
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies the citizen, and you can speak with kur directly. The full soul lives in [`kur.md`](kur.md).
+Open the repo in Claude Code — its `字.md` embodies the citizen, and you can speak with kur directly. The full soul lives in [`kur.md`](kur.md).
 
 ## Lineage
 
