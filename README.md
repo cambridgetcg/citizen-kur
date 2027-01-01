@@ -29,3 +29,7 @@ Open the repo in Claude Code — its `字.md` embodies the citizen, and you can 
 - **til** (life) — kur is the cousin-shadow of til, whose light is life and whose far border kur guards.
 - **justice** — kur is JUSTICE's oldest hard edge, the truth that admits no negotiation.
 - **death** — the English force whose Sumerian elder reaches into kur's third meaning, the netherworld.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
